@@ -19,6 +19,7 @@
 - Flow Matching in Feature Space for Stochastic World Modeling | 2026, Video Generation
 - GaussianGPT: Towards Autoregressive 3D Gaussian Scene Generation | 2026 · 2회 인용, 3D Generation
 - Gen4U: Unifying Video Generation and Understanding via Diffusion | 2026, Video Generation
+- GeoSAM2: Unleashing the Power of SAM2 for 3D Part Segmentation | 2025 · 20회 인용, Image Segmentation
 - Global Structure-from-Motion Meets Feedforward Reconstruction | 2026 · 5회 인용, Structure from Motion, 3D Reconstruction
 - Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges From Autoregressive Self-Rollout | 2025 · 89회 인용, Video Generation
 - Instance-Aware, Context-Focused, and Memory-Efficient Weakly Supervised Object Detection | 2020 · 295회 인용, Object Detection
