@@ -23,6 +23,7 @@
 - Global Structure-from-Motion Meets Feedforward Reconstruction | 2026 · 5회 인용, Structure from Motion, 3D Reconstruction
 - Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges From Autoregressive Self-Rollout | 2025 · 89회 인용, Video Generation
 - Instance-Aware, Context-Focused, and Memory-Efficient Weakly Supervised Object Detection | 2020 · 295회 인용, Object Detection
+- LATTICE: Democratize High-Fidelity 3D Generation at Scale | 2025 · 47회 인용, 3D Generation
 - Learning Convex Decomposition via Feature Fields | 2026, Convex Decomposition
 - LVSM: A Large View Synthesis Model with Minimal 3D Inductive Bias | 2024 · 152회 인용, Novel View Synthesis
 - Local Optimization for Robust Signed Distance Field Collision | 2026, Mesh Optimization
